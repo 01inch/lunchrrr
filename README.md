@@ -1,4 +1,6 @@
-DHSmartScreenshot
+# adc
+
+adc
 =================
 
 UITableView/UIScrollView Category to get really easy, smart and instant screenshot images like no other library out there for iOS 5+ devices.
@@ -22,10 +24,10 @@ Installation
 1. The preferred way of installation is via [Cocoapods](http://cocoapods.org). Just add 
 
 ```ruby
-pod 'DHSmartScreenshot'
+pod 'adc'
 ```
 
-to your Podfile and run `pod install`. It will install the most recent version of DHSmartScreenshot.
+to your Podfile and run `pod install`. It will install the most recent version of adc.
 
 Alternatively you could copy all the files in the ```Classes/``` directory into your project. Be sure 'Copy items to destination group's folder' is checked.
 
@@ -33,7 +35,7 @@ Alternatively you could copy all the files in the ```Classes/``` directory into 
 Usage
 -----
 
-1. Import the header: ```#import "DHSmartScreenshot.h"```
+1. Import the header: ```#import "adc.h"```
 
 2. Call 
 ```objective-c
@@ -101,4 +103,4 @@ David Hernandez ([dav.viidd94@gmail.com](mailto:dav.viidd94@gmail.com))
 License
 -------
 
-DHSmartScreenshot is under the MIT License.
+adc is under the MIT License.
